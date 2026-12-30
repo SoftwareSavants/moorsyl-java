@@ -32,7 +32,7 @@ import com.moorsyl.api.SmsApi;
 import com.moorsyl.api.VerifyApi;
 
 ApiClient client = new ApiClient();
-client.setApiKey("sk_live_...");
+client.setApiKey("sk_...");
 
 SmsApi sms = new SmsApi(client);
 VerifyApi verify = new VerifyApi(client);
@@ -51,7 +51,7 @@ import com.moorsyl.model.SmsSendRequest;
 import com.moorsyl.model.SmsSend200Response;
 
 ApiClient client = new ApiClient();
-client.setApiKey("sk_live_...");
+client.setApiKey("sk_...");
 
 SmsApi sms = new SmsApi(client);
 
@@ -87,7 +87,7 @@ import com.moorsyl.ApiClient;
 import com.moorsyl.api.VerifyApi;
 
 ApiClient client = new ApiClient();
-client.setApiKey("pk_live_...");
+client.setApiKey("pk_...");
 
 VerifyApi verify = new VerifyApi(client);
 ```
@@ -132,7 +132,7 @@ import com.moorsyl.model.*;
 public class PhoneVerification {
     public static boolean verifyPhoneNumber(String phoneNumber, String userCode) throws Exception {
         ApiClient client = new ApiClient();
-        client.setApiKey("pk_live_...");
+        client.setApiKey("pk_...");
         VerifyApi verify = new VerifyApi(client);
 
         // Step 1 — send the code
