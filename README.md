@@ -2,6 +2,7 @@
 
 Official Java client for the [Moorsyl API](https://docs.moorsyl.com) — send SMS, verify phone numbers, and react to events in Mauritania.
 
+- Website — [Moorsyl, the SMS API for Mauritania](https://moorsyl.com)
 - Documentation — [docs.moorsyl.com](https://docs.moorsyl.com)
 - Source — [github.com/SoftwareSavants/moorsyl-java](https://github.com/SoftwareSavants/moorsyl-java)
 - Maven Central — [`com.moorsyl:moorsyl-java`](https://central.sonatype.com/artifact/com.moorsyl/moorsyl-java)
