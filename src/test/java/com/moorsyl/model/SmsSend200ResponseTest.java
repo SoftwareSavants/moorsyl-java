@@ -18,6 +18,7 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import com.moorsyl.model.SmsSend200ResponseNotice;
 import java.io.IOException;
 import java.util.Arrays;
 import org.junit.jupiter.api.Disabled;
@@ -46,6 +47,14 @@ public class SmsSend200ResponseTest {
     }
 
     /**
+     * Test the property 'messageId'
+     */
+    @Test
+    public void messageIdTest() {
+        // TODO: test messageId
+    }
+
+    /**
      * Test the property 'idempotencyKey'
      */
     @Test
@@ -59,6 +68,22 @@ public class SmsSend200ResponseTest {
     @Test
     public void organizationIdTest() {
         // TODO: test organizationId
+    }
+
+    /**
+     * Test the property 'from'
+     */
+    @Test
+    public void fromTest() {
+        // TODO: test from
+    }
+
+    /**
+     * Test the property 'notice'
+     */
+    @Test
+    public void noticeTest() {
+        // TODO: test notice
     }
 
 }

@@ -10,6 +10,7 @@ docs/SmsApi.md
 docs/SmsGet200Response.md
 docs/SmsGetRequest.md
 docs/SmsSend200Response.md
+docs/SmsSend200ResponseNotice.md
 docs/SmsSendRequest.md
 docs/VerifyApi.md
 docs/VerifyCheck200Response.md
@@ -49,6 +50,7 @@ src/main/java/com/moorsyl/model/AbstractOpenApiSchema.java
 src/main/java/com/moorsyl/model/SmsGet200Response.java
 src/main/java/com/moorsyl/model/SmsGetRequest.java
 src/main/java/com/moorsyl/model/SmsSend200Response.java
+src/main/java/com/moorsyl/model/SmsSend200ResponseNotice.java
 src/main/java/com/moorsyl/model/SmsSendRequest.java
 src/main/java/com/moorsyl/model/VerifyCheck200Response.java
 src/main/java/com/moorsyl/model/VerifyCheckRequest.java
@@ -59,6 +61,7 @@ src/test/java/com/moorsyl/api/SmsApiTest.java
 src/test/java/com/moorsyl/api/VerifyApiTest.java
 src/test/java/com/moorsyl/model/SmsGet200ResponseTest.java
 src/test/java/com/moorsyl/model/SmsGetRequestTest.java
+src/test/java/com/moorsyl/model/SmsSend200ResponseNoticeTest.java
 src/test/java/com/moorsyl/model/SmsSend200ResponseTest.java
 src/test/java/com/moorsyl/model/SmsSendRequestTest.java
 src/test/java/com/moorsyl/model/VerifyCheck200ResponseTest.java

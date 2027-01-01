@@ -134,13 +134,31 @@ paths:
       - application/json
 components:
   schemas:
+    sms_send_200_response_notice:
+      description: "Present when the requested sender ID is still awaiting approval:\
+        \ the message was sent from the default MOORSYL sender instead."
+      example:
+        requestedFrom: requestedFrom
+        code: ""
+        message: message
+      properties:
+        code: {}
+        requestedFrom:
+          description: "The sender ID you asked for, which is awaiting approval."
+          type: string
+        message:
+          type: string
+      required:
+      - code
+      - message
+      - requestedFrom
     verify_check_request:
       properties:
         verificationId:
           type: string
         code:
-          maxLength: 6
-          minLength: 6
+          maxLength: 10
+          minLength: 4
           type: string
       required:
       - code
@@ -170,21 +188,35 @@ components:
           type: string
       required:
       - body
-      - to
     sms_send_200_response:
       example:
         organizationId: organizationId
         idempotencyKey: idempotencyKey
         accepted: ""
+        messageId: messageId
+        from: from
+        notice:
+          requestedFrom: requestedFrom
+          code: ""
+          message: message
       properties:
         accepted: {}
+        messageId:
+          type: string
         idempotencyKey:
           type: string
         organizationId:
           type: string
+        from:
+          description: The sender ID the message is sent with.
+          type: string
+        notice:
+          $ref: '#/components/schemas/sms_send_200_response_notice'
       required:
       - accepted
+      - from
       - idempotencyKey
+      - messageId
       - organizationId
     sms_get_200_response:
       example:
