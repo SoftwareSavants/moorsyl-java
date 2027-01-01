@@ -96,6 +96,7 @@ public class JSON {
         gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.SmsGet200Response.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.SmsGetRequest.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.SmsSend200Response.CustomTypeAdapterFactory());
+        gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.SmsSend200ResponseNotice.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.SmsSendRequest.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.VerifyCheck200Response.CustomTypeAdapterFactory());
         gsonBuilder.registerTypeAdapterFactory(new com.moorsyl.model.VerifyCheckRequest.CustomTypeAdapterFactory());
